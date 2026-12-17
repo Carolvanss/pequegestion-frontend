@@ -19,7 +19,7 @@ function PaginaRegistrarNino() {
     try {
       await registrarNino(nino);
       setMensaje("Niño registrado correctamente");
-      irA("/inicio");
+ 
     } catch {
       setMensaje("No se pudo registrar el niño. Intente de nuevo.");
     }
